@@ -6,6 +6,7 @@ bedrock = boto3.client(
     region_name='us-east-1'
 )
 
+#"anthropic.claude-haiku-4-5-20251001-v1:0"
 modelId = 'anthropic.claude-3-sonnet-20240229-v1:0'
 
 def lambda_handler(event, context):
@@ -56,4 +57,5 @@ def lambda_handler(event, context):
             'prompt': text,
             'response': response
         })
+
     }
